@@ -1,0 +1,13 @@
+.git
+.gitignore
+test/
+tests/
+*.test.js
+*.spec.js
+.eslintrc*
+.prettierrc*
+CONTRIBUTING.md
+.github/
+node_modules/
+*.log
+.DS_Store

@@ -1,0 +1,45 @@
+{
+  "name": "@sarmkadan/claude-client",
+  "version": "1.0.0",
+  "description": "Lightweight Claude API client - streaming, tool use, vision, zero dependencies",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test/basic.js"
+  },
+  "keywords": [
+    "claude",
+    "anthropic",
+    "ai",
+    "llm",
+    "api",
+    "client",
+    "chatbot"
+  ],
+  "author": "Vladyslav Zaiets <rutova2@gmail.com> (https://sarmkadan.com)",
+  "license": "MIT",
+  "homepage": "https://sarmkadan.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarmkadan/claude-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sarmkadan/claude-client/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "exports": {
+    ".": {
+      "require": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ]
+}
